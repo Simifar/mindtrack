@@ -6,7 +6,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: ui-sans-serif, system-ui, sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
   --color-ring: var(--ring);
   --color-input: var(--input);
@@ -47,89 +47,88 @@
   --radius-xl: calc(var(--radius) + 4px);
 }
 
+/* Iris UI Design — neutral surfaces, genuine MindTrack teal, meaningful clinical states. */
 :root {
-  --radius: 0.875rem;
-  /* Тёплая бумага: фон чуть темнее карточек, «утопленные» зоны ещё темнее. */
-  --background: oklch(0.974 0.009 84);
-  --foreground: oklch(0.225 0.016 70);
-  --card: oklch(0.994 0.004 88);
-  --card-foreground: oklch(0.225 0.016 70);
-  --popover: oklch(0.994 0.004 88);
-  --popover-foreground: oklch(0.225 0.016 70);
-  --surface: oklch(0.952 0.011 82);
-  --surface-foreground: oklch(0.3 0.018 72);
-  --primary: oklch(0.465 0.085 172);
-  --primary-foreground: oklch(0.985 0.008 92);
-  --primary-soft: oklch(0.94 0.03 170);
-  --secondary: oklch(0.935 0.022 165);
-  --secondary-foreground: oklch(0.31 0.045 168);
-  --muted: oklch(0.948 0.01 82);
-  --muted-foreground: oklch(0.47 0.02 72);
-  --accent: oklch(0.94 0.024 165);
-  --accent-foreground: oklch(0.28 0.045 168);
-  --destructive: oklch(0.52 0.18 27);
-  --destructive-foreground: oklch(0.99 0.008 92);
-  --border: oklch(0.9 0.013 80);
-  --input: oklch(0.86 0.018 80);
-  --ring: oklch(0.5 0.1 172);
-  --chart-1: oklch(0.58 0.18 27);
-  --chart-2: oklch(0.53 0.11 153);
-  --chart-3: oklch(0.5 0.1 235);
-  --chart-4: oklch(0.66 0.13 83);
-  --chart-5: oklch(0.62 0.14 48);
-  /* Семантическая шкала выраженности: текст читается на тёплой бумаге (AA для 12-13px). */
-  --sev-none: oklch(0.44 0.09 158);
-  --sev-mild: oklch(0.49 0.1 78);
-  --sev-moderate: oklch(0.5 0.13 48);
-  --sev-severe: oklch(0.46 0.16 27);
-  --sev-neutral: oklch(0.46 0.022 76);
-  /* Внимание / срочная помощь. Отдельный смысловой цвет вне акцента. */
-  --attention: oklch(0.62 0.14 55);
-  --attention-foreground: oklch(0.38 0.11 48);
-  --attention-surface: oklch(0.96 0.03 75);
-  --shadow-tint: oklch(0.32 0.03 70);
-  --shadow-sm: 0 1px 2px color-mix(in oklab, var(--shadow-tint) 7%, transparent);
-  --shadow-md: 0 1px 2px color-mix(in oklab, var(--shadow-tint) 6%, transparent), 0 8px 24px -12px color-mix(in oklab, var(--shadow-tint) 22%, transparent);
+  color-scheme: light;
+  --radius: 1rem;
+  --background: #f5f5f7;
+  --foreground: #1d1d1f;
+  --card: #ffffff;
+  --card-foreground: #1d1d1f;
+  --popover: #ffffff;
+  --popover-foreground: #1d1d1f;
+  --surface: #eeeef1;
+  --surface-foreground: #343437;
+  --primary: #08776b;
+  --primary-foreground: #ffffff;
+  --primary-soft: #e5f4f0;
+  --secondary: #eef4f1;
+  --secondary-foreground: #246356;
+  --muted: #eeeef1;
+  --muted-foreground: #66666d;
+  --accent: #e8f2ef;
+  --accent-foreground: #155e52;
+  --destructive: #b42336;
+  --destructive-foreground: #ffffff;
+  --border: #dcdce1;
+  --input: #c5c6cb;
+  --ring: #08776b;
+  --chart-1: #b42336;
+  --chart-2: #08776b;
+  --chart-3: #3a73b5;
+  --chart-4: #917109;
+  --chart-5: #b66524;
+  --sev-none: #26734b;
+  --sev-mild: #825b0e;
+  --sev-moderate: #99511b;
+  --sev-severe: #a42b37;
+  --sev-neutral: #66666d;
+  --attention: #ad6522;
+  --attention-foreground: #74420f;
+  --attention-surface: #fff3e0;
+  --shadow-tint: #252834;
+  --shadow-sm: 0 1px 5px rgb(22 24 30 / 3%);
+  --shadow-md: 0 8px 26px -14px rgb(22 24 30 / 24%);
 }
-
 .dark {
-  --background: oklch(0.168 0.009 170);
-  --foreground: oklch(0.94 0.01 92);
-  --card: oklch(0.205 0.012 168);
-  --card-foreground: oklch(0.94 0.01 92);
-  --popover: oklch(0.225 0.013 168);
-  --popover-foreground: oklch(0.94 0.01 92);
-  --surface: oklch(0.188 0.011 168);
-  --surface-foreground: oklch(0.86 0.014 95);
-  --primary: oklch(0.76 0.095 168);
-  --primary-foreground: oklch(0.18 0.025 168);
-  --primary-soft: oklch(0.27 0.035 168);
-  --secondary: oklch(0.27 0.022 166);
-  --secondary-foreground: oklch(0.91 0.02 95);
-  --muted: oklch(0.245 0.013 166);
-  --muted-foreground: oklch(0.76 0.018 100);
-  --accent: oklch(0.27 0.026 166);
-  --accent-foreground: oklch(0.95 0.01 92);
-  --destructive: oklch(0.64 0.17 28);
-  --destructive-foreground: oklch(0.18 0.02 28);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.76 0.095 168);
-  --chart-1: oklch(0.7 0.16 28);
-  --chart-2: oklch(0.74 0.12 155);
-  --chart-3: oklch(0.72 0.105 235);
-  --chart-4: oklch(0.8 0.13 88);
-  --chart-5: oklch(0.76 0.13 50);
-  --sev-none: oklch(0.82 0.11 158);
-  --sev-mild: oklch(0.84 0.12 82);
-  --sev-moderate: oklch(0.8 0.14 55);
-  --sev-severe: oklch(0.76 0.15 28);
-  --sev-neutral: oklch(0.8 0.02 100);
-  --attention: oklch(0.78 0.13 62);
-  --attention-foreground: oklch(0.92 0.05 78);
-  --attention-surface: oklch(0.27 0.045 55);
-  --shadow-sm: 0 1px 2px rgb(0 0 0 / 30%);
-  --shadow-md: 0 1px 2px rgb(0 0 0 / 30%), 0 10px 28px -14px rgb(0 0 0 / 60%);
+  color-scheme: dark;
+  --background: #161617;
+  --foreground: #f5f5f7;
+  --card: #232325;
+  --card-foreground: #f5f5f7;
+  --popover: #2a2a2d;
+  --popover-foreground: #f5f5f7;
+  --surface: #1e1e20;
+  --surface-foreground: #d8d8dc;
+  --primary: #86d8c8;
+  --primary-foreground: #142e29;
+  --primary-soft: #243c37;
+  --secondary: #293d37;
+  --secondary-foreground: #c5e8dc;
+  --muted: #303033;
+  --muted-foreground: #b2b2b8;
+  --accent: #2d423c;
+  --accent-foreground: #d0eae2;
+  --destructive: #ff9aab;
+  --destructive-foreground: #321319;
+  --border: #414147;
+  --input: #5a5a61;
+  --ring: #86d8c8;
+  --chart-1: #ff9aab;
+  --chart-2: #86d8c8;
+  --chart-3: #a0c9ff;
+  --chart-4: #efd186;
+  --chart-5: #f0ad79;
+  --sev-none: #86d8ac;
+  --sev-mild: #efd186;
+  --sev-moderate: #f0ad79;
+  --sev-severe: #ff9aab;
+  --sev-neutral: #b2b2b8;
+  --attention: #eab67c;
+  --attention-foreground: #f7d8ac;
+  --attention-surface: #402f22;
+  --shadow-sm: 0 1px 4px rgb(0 0 0 / 12%);
+  --shadow-md: 0 8px 24px -8px rgb(0 0 0 / 45%);
 }
 
 @layer base {
@@ -191,18 +190,17 @@
 
   /* Заголовок страницы: крупный, плотный, без декоративных эффектов. */
   .page-title {
-    font-size: clamp(1.75rem, 1.35rem + 1.6vw, 2.5rem);
+    font-size: clamp(2rem, 1.65rem + 1.6vw, 2.85rem);
     line-height: 1.08;
-    font-weight: 650;
-    letter-spacing: -0.028em;
+    font-weight: 700;
+    letter-spacing: -0.045em;
   }
 
   .eyebrow {
-    font-size: 0.75rem;
-    line-height: 1rem;
+    font-size: 0.8125rem;
+    line-height: 1.1rem;
     font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    letter-spacing: 0;
     color: var(--muted-foreground);
   }
 
@@ -229,9 +227,9 @@
     max-width: 30rem;
     margin-inline: auto;
     border: 1px solid color-mix(in oklab, var(--border) 85%, transparent);
-    border-radius: 1.5rem;
+    border-radius: 1.25rem;
     background: color-mix(in oklab, var(--card) 88%, transparent);
-    box-shadow: 0 14px 36px color-mix(in oklab, var(--shadow-tint) 16%, transparent), 0 2px 8px color-mix(in oklab, var(--shadow-tint) 8%, transparent);
+    box-shadow: 0 8px 28px color-mix(in oklab, var(--shadow-tint) 9%, transparent);
     backdrop-filter: blur(20px) saturate(150%);
     -webkit-backdrop-filter: blur(20px) saturate(150%);
   }
@@ -246,8 +244,20 @@
   }
 
   /* Формы помечают незаполненные значения, а не притворяются ответом. */
+  .mindtrack-sidebar [aria-current="page"] { color: var(--primary); background: var(--primary-soft); box-shadow: none; }
+  .mindtrack-sidebar [aria-current="page"]::before { display:none; }
+  .mindtrack-sidebar nav { scrollbar-width:thin; }
+  .mindtrack-feature { background:var(--card); border:1px solid var(--border); border-radius:1.75rem; }
+  .mindtrack-feature-symbol { color:var(--primary); background:var(--primary-soft); }
+  .mindtrack-feature-privacy { background:var(--primary-soft); color:var(--foreground); border:1px solid color-mix(in srgb,var(--primary) 16%,var(--border)); }
+  .mindtrack-range { border:1px solid var(--border); background:var(--background); border-radius:1rem; padding: 1rem; }
+  .mindtrack-range input[type="range"] { min-height:32px; }
+  .mindtrack-range input[data-touched="false"] { accent-color:var(--muted-foreground); }
+  html { scroll-padding-top:5rem; }
+  .mindtrack-range .range-value { font-size: .875rem; font-weight:600; color:var(--primary); background:var(--primary-soft); }
   .range-value-empty {
-    color: var(--muted-foreground);
+    color: var(--muted-foreground) !important;
+    background: var(--muted) !important;
     font-weight: 400;
   }
 

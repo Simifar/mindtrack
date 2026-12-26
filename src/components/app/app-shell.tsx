@@ -54,10 +54,10 @@ function Logo() {
       aria-label="MindTrack — на главную"
       className="flex w-fit items-center gap-3 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
     >
-      <MindTrackMark className="h-10 w-10 shrink-0 rounded-xl" />
+      <MindTrackMark className="h-9 w-9 shrink-0 rounded-xl" />
       <div className="leading-tight">
         <div className="text-base font-semibold tracking-tight">MindTrack</div>
-        <div className="mt-0.5 text-[11px] text-muted-foreground">самонаблюдение и подготовка</div>
+        <div className="mt-0.5 text-[11px] text-muted-foreground">личное пространство</div>
       </div>
     </AppLink>
   );
@@ -74,14 +74,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     <div className="app-shell flex min-h-screen bg-background">
       <a href="#main-content" className="skip-link">К основному содержимому</a>
       {/* Десктоп: левый sidebar */}
-      <aside className="no-print sticky top-0 hidden h-screen w-[16.5rem] shrink-0 flex-col border-r border-border/70 bg-surface/60 lg:flex">
-        <div className="px-6 py-6">
+      <aside className="mindtrack-sidebar no-print sticky top-0 hidden h-screen w-[15rem] shrink-0 flex-col border-r border-border/70 bg-surface lg:flex">
+        <div className="px-5 py-5">
           <Logo />
         </div>
-        <nav aria-label="Основные разделы" className="flex-1 space-y-5 overflow-y-auto px-3 pb-4">
+        <nav aria-label="Основные разделы" className="flex-1 space-y-4 overflow-y-auto px-3 pb-3">
           {NAV_GROUPS.map((group) => (
             <div key={group.title} className="space-y-1">
-              <p className="px-3.5 text-[11px] font-medium uppercase tracking-[0.08em] text-muted-foreground/80">
+              <p className="px-3.5 text-xs font-medium text-muted-foreground">
                 {group.title}
               </p>
               {group.ids.map((id) => {
@@ -110,7 +110,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </div>
           ))}
         </nav>
-        <div className="space-y-3 px-5 pb-5">
+        <div className="space-y-2 px-4 pb-4">
           <div className="rounded-2xl border border-border/80 bg-card p-4 text-xs leading-relaxed text-muted-foreground">
             <p className="font-medium text-foreground">Только на этом устройстве</p>
             <p className="mt-1">Без аккаунта и отправки ответов на сервер.</p>
@@ -153,7 +153,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <ThemeToggle />
         </header>
 
-        <main id="main-content" tabIndex={-1} className="mx-auto w-full max-w-6xl flex-1 px-4 pb-12 pt-6 outline-none sm:px-7 sm:pt-9 lg:px-10">{children}</main>
+        <main id="main-content" tabIndex={-1} className="mx-auto w-full max-w-6xl flex-1 px-4 pb-12 pt-6 outline-none sm:px-7 sm:pt-9 lg:px-12">{children}</main>
 
         <DisclaimerFooter />
       </div>

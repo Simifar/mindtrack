@@ -335,7 +335,7 @@ export function TestRunnerView({ codeOverride }: { codeOverride?: string }) {
           id="question-text"
           ref={questionRef}
           tabIndex={-1}
-          className="text-lg font-semibold leading-relaxed tracking-tight outline-none sm:text-xl"
+          className="text-xl font-semibold leading-relaxed tracking-tight outline-none sm:text-2xl"
         >
           {def.questions[current]}
         </h2>
@@ -359,7 +359,7 @@ export function TestRunnerView({ codeOverride }: { codeOverride?: string }) {
                 tabIndex={opt.value === tabStop ? 0 : -1}
                 onClick={() => selectAnswer(opt.value)}
                 className={cn(
-                  "flex min-h-12 w-full items-center gap-3 rounded-xl border px-3.5 py-3 text-left transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring disabled:cursor-wait",
+                  "flex min-h-14 w-full items-center gap-3 rounded-xl border px-4 py-3.5 text-left transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring disabled:cursor-wait",
                   selected
                     ? "border-primary bg-primary-soft"
                     : "border-border bg-card hover:border-primary/40 hover:bg-surface",
@@ -368,7 +368,7 @@ export function TestRunnerView({ codeOverride }: { codeOverride?: string }) {
                 <span
                   aria-hidden="true"
                   className={cn(
-                    "flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border text-xs font-semibold tabular-nums transition",
+                    "flex h-8 w-8 shrink-0 items-center justify-center rounded-full border text-xs font-semibold tabular-nums transition",
                     selected ? "border-primary bg-primary text-primary-foreground" : "border-border text-muted-foreground",
                   )}
                 >

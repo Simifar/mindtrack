@@ -153,7 +153,22 @@ function FirstRun() {
   ];
 
   return (
-    <div className="space-y-10">
+    <div className="space-y-8 sm:space-y-10">
+      <section aria-label="Начните с себя" className="grid gap-3 lg:grid-cols-[minmax(0,1.8fr)_minmax(0,1fr)]">
+        <div className="mindtrack-feature flex min-w-0 flex-col items-start p-6 sm:p-8">
+          <span className="mindtrack-feature-symbol mb-5 flex size-12 items-center justify-center rounded-2xl"><BookHeart aria-hidden="true" className="size-6" /></span>
+          <p className="text-sm font-semibold text-primary">Самонаблюдение</p>
+          <h2 className="mt-2 text-[1.65rem] font-semibold leading-tight tracking-tight sm:text-3xl">Отметьте своё состояние</h2>
+          <p className="mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">Настроение, сон и то, что повлияло на день. Записывайте с удобной для себя частотой.</p>
+          <div className="mt-6 flex w-full flex-wrap gap-2"><Button asChild size="lg"><AppLink path="/diary">Открыть дневник</AppLink></Button><Button asChild size="lg" variant="outline"><AppLink path="/tests">Выбрать опросник</AppLink></Button></div>
+        </div>
+        <div className="mindtrack-feature mindtrack-feature-privacy flex flex-col items-start p-6 sm:p-8">
+          <LockKeyhole aria-hidden="true" className="mb-5 size-6 text-primary" />
+          <h2 className="text-xl font-semibold tracking-tight">Только для вас</h2>
+          <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">Без регистрации и аналитики. Ответы и записи остаются в браузере, их можно экспортировать или удалить.</p>
+          <AppLink path="/privacy" className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary hover:underline">Управление данными <ArrowRight aria-hidden="true" className="size-4" /></AppLink>
+        </div>
+      </section>
       <section aria-labelledby="start-heading" className="space-y-4">
         <SectionHeading id="start-heading" title="С чего начать" description="Обычно начинают с общего самочувствия — это займёт пару минут." />
         <div className="grid gap-3 md:grid-cols-3">
@@ -192,29 +207,7 @@ function FirstRun() {
         </ol>
       </section>
 
-      <PrivacyNote />
     </div>
-  );
-}
-
-function PrivacyNote() {
-  return (
-    <aside className="flex flex-col gap-3 rounded-2xl border border-border/70 bg-card p-5 sm:flex-row sm:items-center sm:justify-between">
-      <div className="flex items-start gap-3">
-        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary-soft text-primary">
-          <LockKeyhole aria-hidden="true" className="h-5 w-5" />
-        </span>
-        <div>
-          <p className="font-medium">Данные остаются у вас</p>
-          <p className="mt-0.5 text-sm leading-relaxed text-muted-foreground">
-            Без аккаунта, аналитики и отправки ответов. Удалить всё можно в один шаг.
-          </p>
-        </div>
-      </div>
-      <AppLink path="/privacy" className="inline-flex min-h-11 shrink-0 items-center rounded-lg px-1 text-sm font-medium text-primary underline-offset-4 hover:underline">
-        О приватности
-      </AppLink>
-    </aside>
   );
 }
 

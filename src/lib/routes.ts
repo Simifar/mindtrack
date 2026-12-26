@@ -34,6 +34,9 @@ export function navigate(path: string): void {
   if (typeof window === "undefined") return;
   window.history.pushState({}, "", `${BASE_PATH}${path}` || "/");
   window.dispatchEvent(new PopStateEvent("popstate"));
+  // A new section starts at its heading rather than the previous page's scroll offset.
+  window.scrollTo(0, 0);
+  window.requestAnimationFrame(() => window.scrollTo(0, 0));
 }
 
 export function pathForView(view: ViewId, activeTestCode: string | null): string {

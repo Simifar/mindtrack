@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
  * к приёму, из-за чего кольцо фокуса и радиус расходились с кнопками.
  */
 export const fieldClass =
-  "w-full rounded-xl border border-input bg-background px-3 py-2 text-sm text-foreground shadow-xs outline-none transition placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px]";
+  "w-full min-h-11 rounded-xl border border-input bg-background px-3.5 py-2.5 text-sm text-foreground shadow-xs outline-none transition placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-ring focus-visible:ring-[3px]";
 
 export function TextField({
   label,
@@ -67,14 +67,14 @@ export function RangeField({
   const hintId = `${id}-hint`;
 
   return (
-    <div className="space-y-1.5 text-sm">
+    <div className="mindtrack-range space-y-1.5 text-sm">
       <div className="flex items-center justify-between gap-2">
         <label htmlFor={id} className="font-medium">
           {label}
         </label>
         <span
           className={cn(
-            "rounded-lg bg-muted px-2 py-0.5 text-xs tabular-nums",
+            "range-value rounded-lg px-2 py-0.5 tabular-nums",
             !touched && "range-value-empty",
           )}
         >
@@ -84,6 +84,7 @@ export function RangeField({
       <input
         id={id}
         type="range"
+        data-touched={touched}
         min="0"
         max={max}
         step="1"

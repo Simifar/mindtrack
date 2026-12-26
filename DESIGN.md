@@ -6,8 +6,8 @@ MindTrack is a quiet, local-first companion for noticing patterns and preparing 
 
 ## Visual language
 
-- Use warm paper and soft stone surfaces in light mode, with deep charcoal and muted green surfaces in dark mode.
-- Use muted teal as the main action color. Keep red, amber, and green for meaning such as urgent help and score categories; never use color as the only cue.
+- Use neutral Apple-inspired light grey with white cards; dark mode uses lifted charcoal. Keep the existing MindTrack teal identity and clear clinical semantics.
+- Use accessible teal (#08776b light, #86d8c8 dark) as the main action color. Keep red, amber, and green for meaning such as urgent help and score categories; never use color as the only cue.
 - Use the system sans-serif stack. Do not load fonts or assets from a third party.
 - Prefer clear section headings, short descriptions, readable line lengths, and generous spacing over decoration.
 - Cards group related information; use light borders and restrained shadows. Avoid a grid of identical, strongly outlined panels.
@@ -16,7 +16,7 @@ MindTrack is a quiet, local-first companion for noticing patterns and preparing 
 ## Layout and navigation
 
 - Keep the existing static Next.js export, explicit base-path support, and browser-only storage.
-- At desktop widths, use one persistent left navigation rail and a compact top bar.
+- At desktop widths, use one persistent neutral left navigation rail and a compact top bar. The home first-run view gives diary and questionnaire entry points a clear visual hierarchy with an explicit privacy panel.
 - At mobile widths, keep one bottom navigation with five destinations, safe-area spacing, 44px minimum targets, and enough page padding to scroll the last content clear of it.
 - Let long forms use a readable single-column flow with optional grouped sections. Keep page content within a comfortable reading width.
 - Check 320px, 390px, tablet, desktop, and print layouts. Long labels and text must wrap without horizontal scrolling.

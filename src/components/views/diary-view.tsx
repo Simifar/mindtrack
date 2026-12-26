@@ -272,7 +272,7 @@ export function DiaryView() {
               onChange={(value) => update("mood", value)}
               hint="0 — очень тяжело, 5 — примерно обычно, 10 — необычно высоко"
             />
-            <label className="space-y-1.5 text-sm">
+            <label className="mindtrack-range block space-y-1.5 text-sm">
               <span className="font-medium">Сон, часов</span>
               <input
                 type="text"
